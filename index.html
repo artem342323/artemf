@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mint Pistachio Gelato — Vioty</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/html_2.html" class="logo">Vioty</a>
+      <nav class="nav">
+        <a href="#" class="nav__link">Main</a>
+        <a href="#" class="nav__link">About Us</a>
+        <a href="/html_2.html" class="nav__link nav__link--active">Flavors</a>
+        <a href="#" class="nav__link">App</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#" class="icon-btn" aria-label="LinkedIn">in</a>
+        <a href="#" class="icon-btn" aria-label="Facebook">f</a>
+        <a href="#" class="icon-btn" aria-label="Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1"></circle>
+          </svg>
+        </a>
+        <a href="#" class="icon-btn cart-btn" aria-label="Cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="#">Main</a>
+      <span>/</span>
+      <a href="#">Flavors</a>
+      <span>/</span>
+      <span class="breadcrumbs__current">Mint Pistachio Gelato</span>
+    </nav>
+
+    <section class="product">
+      <div class="product__gallery">
+        <div class="gallery__main">
+          <img src="images/greenso.jpg" alt="Mint Pistachio Gelato tub">
+        </div>
+        <div class="gallery__thumbs">
+          <div class="thumb thumb--active">
+            <img src="images/greenso.jpg" alt="Thumbnail 1">
+          </div>
+          <div class="thumb">
+            <img src="images/sogreen.jpg" alt="Thumbnail 2">
+          </div>
+          <div class="thumb">
+            <img src="images/megagreen.jpg" alt="Thumbnail 3">
+          </div>
+        </div>
+      </div>
+
+      <div class="product__info">
+        <span class="badge">ARTISAN BATCH</span>
+        <h1 class="product__title">Mint Pistachio<br>Gelato</h1>
+
+        <div class="product__rating">
+          <span class="star">★</span>
+          <span class="rating-score">4.9</span>
+          <span class="rating-count">(128 reviews)</span>
+        </div>
+
+        <div class="product__price">
+          <span class="price-current">$19.55</span>
+          <span class="price-old">$22.95</span>
+        </div>
+
+        <p class="product__desc">
+          Churned in small batches with roasted Sicilian pistachios and fresh garden mint for a silky, slow-melt finish.
+        </p>
+
+        <div class="product__buttons">
+          <button type="button" class="btn btn--primary">Add to Cart</button>
+          <button type="button" class="btn btn--outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            Save to Wishlist
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>Key Ingredients</h3>
+        <p>Sicilian roasted pistachios, fresh garden mint, organic whole milk, natural cane sugar, pure heavy cream.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Texture &amp; Finish</h3>
+        <p>Ultra-creamy, velvety, slow-melt gelato texture with finely ground nutty crunch.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Allergens</h3>
+        <p>Contains tree nuts (pistachios), dairy. Made in a gluten-free facility.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Storage</h3>
+        <p>Keep frozen at -18°C. Best softened for 5 minutes before serving.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="logo">Vioty</a>
+        <p>Real Speciality Italian<br>Ice Cream</p>
+      </div>
+      <div class="footer__col">
+        <h4>MENU</h4>
+        <ul>
+          <li><a href="#">Main</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Flavors</a></li>
+          <li><a href="#">App</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>CONTACTS</h4>
+        <ul>
+          <li><a href="tel:+18005558468">+1 800 555 VIOTY</a></li>
+          <li><a href="mailto:hello@viotyicecream.com">hello@viotyicecream.com</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>LOCATION</h4>
+        <p>122 San Pietro Avenue,<br>Milan, Italy</p>
+        <span class="copyright">© 2026 Vioty. All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
